@@ -1,0 +1,6 @@
+{
+  "name": "NINH BÌNH DISCOVERY",
+  "description": "Khám phá du lịch, di sản văn hóa lịch sử và tinh hoa ẩm thực Ninh Bình – Vẻ đẹp vùng đất Cố đô.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
